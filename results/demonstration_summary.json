@@ -1,0 +1,181 @@
+{
+  "data_provenance": "synthetic demonstration data only",
+  "survey": {
+    "synthetic_respondents": 400,
+    "data_quality": {
+      "rows_in": 400,
+      "invalid_category:age_band": 0,
+      "invalid_category:education": 0,
+      "invalid_binary:uses_mobile_banking": 0,
+      "invalid_binary:holds_crypto": 0,
+      "invalid_binary:experienced_scam_attempt": 0,
+      "invalid_binary:lost_money_to_scam": 0,
+      "invalid_likert:dfl_verify_sender": 0,
+      "invalid_likert:dfl_otp_sharing": 0,
+      "invalid_likert:dfl_url_check": 0,
+      "invalid_likert:dfl_2fa": 0,
+      "invalid_likert:trust_banks_digital": 0,
+      "invalid_likert:trust_crypto_platforms": 0,
+      "invalid_likert:trust_cash_safer": 0,
+      "invalid_likert:trust_regulation": 0,
+      "rows_with_any_missing": 62
+    },
+    "reliability": {
+      "digital_financial_literacy": {
+        "items": [
+          "dfl_verify_sender",
+          "dfl_otp_sharing",
+          "dfl_url_check",
+          "dfl_2fa"
+        ],
+        "complete_respondents": 373,
+        "cronbach_alpha": 0.8039785705804336,
+        "item_total_correlations": {
+          "dfl_verify_sender": 0.6005712715639819,
+          "dfl_otp_sharing": 0.6148954452340205,
+          "dfl_url_check": 0.5903276501529372,
+          "dfl_2fa": 0.6679146751168833
+        }
+      },
+      "trust_digital_finance": {
+        "items": [
+          "trust_banks_digital",
+          "trust_crypto_platforms",
+          "trust_cash_safer",
+          "trust_regulation"
+        ],
+        "complete_respondents": 361,
+        "cronbach_alpha": 0.8420112105497429,
+        "item_total_correlations": {
+          "trust_banks_digital": 0.6924727615605022,
+          "trust_crypto_platforms": 0.6793623037369928,
+          "trust_cash_safer": 0.66982969146338,
+          "trust_regulation": 0.6628845214624656
+        }
+      }
+    },
+    "scam_attempt_rate": 0.525,
+    "scam_loss_rate": 0.205,
+    "crypto_holding_rate": 0.26,
+    "chi_square_crypto_vs_loss": {
+      "row_var": "holds_crypto",
+      "col_var": "lost_money_to_scam",
+      "n": 400,
+      "chi2": 0.002583205528442562,
+      "dof": 1,
+      "p_value": 0.9594647742763353,
+      "cramers_v": 0.002541262249573311,
+      "min_expected_count": 21.32,
+      "contingency_table": {
+        "0": {
+          "0": 236,
+          "1": 60
+        },
+        "1": {
+          "0": 82,
+          "1": 22
+        }
+      }
+    },
+    "logistic_loss_model": {
+      "outcome": "lost_money_to_scam",
+      "n": 397,
+      "events": 81,
+      "event_rate": 0.2040302267002519,
+      "intercept": -1.3538865045493753,
+      "terms": {
+        "digital_financial_literacy": {
+          "coefficient": -0.7592089218033229,
+          "std_error": 0.1581432166955451,
+          "odds_ratio": 0.4680365340961566,
+          "or_ci95_low": 0.34329346088109786,
+          "or_ci95_high": 0.6381076898071623,
+          "p_value": 1.5805815691147907e-06
+        },
+        "trust_digital_finance": {
+          "coefficient": -0.01732200100914289,
+          "std_error": 0.14843234604875033,
+          "odds_ratio": 0.9828271623393089,
+          "or_ci95_low": 0.7347320535231092,
+          "or_ci95_high": 1.3146959172396535,
+          "p_value": 0.9070980773761724
+        },
+        "holds_crypto": {
+          "coefficient": 0.12281285691667355,
+          "std_error": 0.13617447248542636,
+          "odds_ratio": 1.130672803552051,
+          "or_ci95_low": 0.86581059297152,
+          "or_ci95_high": 1.4765596529659313,
+          "p_value": 0.367121304598661
+        },
+        "experienced_scam_attempt": {
+          "coefficient": 0.49825038227298657,
+          "std_error": 0.14232829632218127,
+          "odds_ratio": 1.6458391607685379,
+          "or_ci95_low": 1.2451884967662765,
+          "or_ci95_high": 2.175402800583154,
+          "p_value": 0.0004640169146370515
+        },
+        "age_band_25-34": {
+          "coefficient": -0.50374034224196,
+          "std_error": 0.35388373236437703,
+          "odds_ratio": 0.6042662649107678,
+          "or_ci95_low": 0.301992692875603,
+          "or_ci95_high": 1.2090945493824186,
+          "p_value": 0.15460202740104034
+        },
+        "age_band_35-44": {
+          "coefficient": 0.011632405498596185,
+          "std_error": 0.36046781910316794,
+          "odds_ratio": 1.0117003250277867,
+          "or_ci95_low": 0.4991320844583982,
+          "or_ci95_high": 2.0506346506896205,
+          "p_value": 0.9742564921815234
+        },
+        "age_band_45-54": {
+          "coefficient": -0.5531346476208959,
+          "std_error": 0.45033045063223043,
+          "odds_ratio": 0.5751441076294891,
+          "or_ci95_low": 0.23792915186641467,
+          "or_ci95_high": 1.3902909414254705,
+          "p_value": 0.21933957482122246
+        },
+        "age_band_55+": {
+          "coefficient": -0.5948307279544887,
+          "std_error": 0.6272721806681187,
+          "odds_ratio": 0.5516559378939957,
+          "or_ci95_low": 0.1613330846978226,
+          "or_ci95_high": 1.8863103893643662,
+          "p_value": 0.34298606608056414
+        }
+      },
+      "note": "Associational model on survey data; not a causal estimate."
+    }
+  },
+  "anonymization": {
+    "identifier_columns_dropped": [
+      "respondent_ref"
+    ],
+    "k_anonymity": {
+      "quasi_identifiers": [
+        "age_band",
+        "education"
+      ],
+      "equivalence_classes": 12,
+      "min_class_size": 1,
+      "records_in_classes_below_5": 4
+    }
+  },
+  "blockchain_costs": {
+    "n_days": 730,
+    "elasticity": 1.3543912554741404,
+    "elasticity_std_error": 0.021756394276942086,
+    "intercept": -4.611408500620572,
+    "r_squared": 0.8418553775440025,
+    "p_value": 9.200403460256583e-294,
+    "spearman_rho": 0.8840171776786258,
+    "median_fee_usd_overall": 1.1084,
+    "p95_fee_usd": 2.9865199999999996,
+    "note": "Synthetic demonstration series; not an empirical estimate."
+  }
+}
