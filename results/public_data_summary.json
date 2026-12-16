@@ -1,0 +1,613 @@
+{
+  "access_date": "2026-12-15",
+  "sources": {
+    "blockchain_info": {
+      "transaction-fees": "https://api.blockchain.info/charts/transaction-fees?timespan=5years&format=json",
+      "n-transactions": "https://api.blockchain.info/charts/n-transactions?timespan=5years&format=json",
+      "market-price": "https://api.blockchain.info/charts/market-price?timespan=5years&format=json",
+      "mempool-size": "https://api.blockchain.info/charts/mempool-size?timespan=5years&format=json"
+    },
+    "mempool_space": "https://mempool.space/api/v1/mining/blocks/fee-rates/3y",
+    "world_bank": {
+      "IT.NET.USER.ZS": "https://api.worldbank.org/v2/country/PAK;IND;BGD/indicator/IT.NET.USER.ZS?format=json&per_page=500&date=2000:2026",
+      "FX.OWN.TOTL.ZS": "https://api.worldbank.org/v2/country/PAK;IND;BGD/indicator/FX.OWN.TOTL.ZS?format=json&per_page=500&date=2000:2026",
+      "IT.CEL.SETS.P2": "https://api.worldbank.org/v2/country/PAK;IND;BGD/indicator/IT.CEL.SETS.P2?format=json&per_page=500&date=2000:2026",
+      "IT.NET.SECR.P6": "https://api.worldbank.org/v2/country/PAK;IND;BGD/indicator/IT.NET.SECR.P6?format=json&per_page=500&date=2000:2026"
+    }
+  },
+  "bitcoin_fees": {
+    "data_provenance": "real public data (Blockchain.info Charts API)",
+    "validation": {
+      "transaction-fees": {
+        "series": "transaction-fees",
+        "rows": 1817,
+        "start": "2021-12-15",
+        "end": "2026-12-08",
+        "duplicate_dates": 0,
+        "missing_values": 0,
+        "non_positive_values": 0
+      },
+      "n-transactions": {
+        "series": "n-transactions",
+        "rows": 1816,
+        "start": "2021-12-16",
+        "end": "2026-12-08",
+        "duplicate_dates": 0,
+        "missing_values": 0,
+        "non_positive_values": 0
+      },
+      "market-price": {
+        "series": "market-price",
+        "rows": 1820,
+        "start": "2021-12-16",
+        "end": "2026-12-09",
+        "duplicate_dates": 0,
+        "missing_values": 0,
+        "non_positive_values": 0
+      },
+      "mempool-size": {
+        "rows": 1505,
+        "start": "2021-12-16",
+        "end": "2026-12-08",
+        "note": "sub-daily observations averaged to daily means"
+      }
+    },
+    "fee_per_tx_usd": {
+      "column": "fee_per_tx_usd",
+      "n_days": 1816,
+      "start": "2021-12-16",
+      "end": "2026-12-08",
+      "mean": 2.5469996266395825,
+      "p5": 0.2796686099343673,
+      "p25": 0.742555171668177,
+      "p50": 1.3402997831902086,
+      "p75": 2.2103812988892235,
+      "p90": 5.245654737003324,
+      "p95": 8.97839014556602,
+      "p99": 22.51579320476619,
+      "max": 127.2135299400248,
+      "max_date": "2024-04-20",
+      "share_days_above_5usd": 0.10242290748898679,
+      "share_days_above_10usd": 0.04460352422907489
+    },
+    "fee_per_tx_btc": {
+      "column": "fee_per_tx_btc",
+      "n_days": 1816,
+      "start": "2021-12-16",
+      "end": "2026-12-08",
+      "mean": 5.919869193772359e-05,
+      "p5": 3.9481738708157055e-06,
+      "p25": 8.907711747738657e-06,
+      "p50": 3.40302608947643e-05,
+      "p75": 6.731856502936883e-05,
+      "p90": 0.00011685166989970947,
+      "p95": 0.00020880223944555622,
+      "p99": 0.0005049065586597437,
+      "max": 0.00199320673857886,
+      "max_date": "2024-04-20",
+      "share_days_above_5usd": null,
+      "share_days_above_10usd": null
+    },
+    "yearly": [
+      {
+        "year": 2021,
+        "days": 16,
+        "median_fee": 2.016461087952673,
+        "mean_fee": 2.3021335799007954,
+        "p90_fee": 3.2520054344179146,
+        "max_fee": 3.411168099378403,
+        "daily_log_volatility": 0.18280944195735196,
+        "annualised_log_volatility": 3.492569484648348
+      },
+      {
+        "year": 2022,
+        "days": 365,
+        "median_fee": 1.4110824424116426,
+        "mean_fee": 1.5167357148852916,
+        "p90_fee": 2.155879320787393,
+        "max_fee": 4.503478717451052,
+        "daily_log_volatility": 0.17215888808454435,
+        "annualised_log_volatility": 3.289090938614336
+      },
+      {
+        "year": 2023,
+        "days": 365,
+        "median_fee": 2.145763754894137,
+        "mean_fee": 4.3534666759647225,
+        "p90_fee": 10.467124265253709,
+        "max_fee": 37.66198834003836,
+        "daily_log_volatility": 0.2755467995344818,
+        "annualised_log_volatility": 5.264314213437397
+      },
+      {
+        "year": 2024,
+        "days": 366,
+        "median_fee": 3.1928662625510125,
+        "mean_fee": 5.157675077950765,
+        "p90_fee": 10.41105322630533,
+        "max_fee": 127.2135299400248,
+        "daily_log_volatility": 0.44201935248951474,
+        "annualised_log_volatility": 8.444767871940957
+      },
+      {
+        "year": 2025,
+        "days": 362,
+        "median_fee": 1.1698000966431499,
+        "mean_fee": 1.1800599776657466,
+        "p90_fee": 1.7795612932383975,
+        "max_fee": 3.574684714473868,
+        "daily_log_volatility": 0.2964886341717082,
+        "annualised_log_volatility": 5.664407402407318
+      },
+      {
+        "year": 2026,
+        "days": 342,
+        "median_fee": 0.34307950255291764,
+        "mean_fee": 0.3830483087538982,
+        "p90_fee": 0.5950066916124125,
+        "max_fee": 1.1747260320004769,
+        "daily_log_volatility": 0.34411243079090525,
+        "annualised_log_volatility": 6.574258759286961
+      }
+    ],
+    "spike_episodes_p95": [
+      {
+        "start": "2023-05-05",
+        "end": "2023-05-12",
+        "calendar_days": 8,
+        "days_above_threshold": 7,
+        "threshold": 8.97839014556602,
+        "peak_fee": 31.440970348138382,
+        "peak_date": "2023-05-08",
+        "median_fee_in_episode": 11.901928193986809
+      },
+      {
+        "start": "2023-11-09",
+        "end": "2024-03-06",
+        "calendar_days": 119,
+        "days_above_threshold": 64,
+        "threshold": 8.97839014556602,
+        "peak_fee": 37.66198834003836,
+        "peak_date": "2023-12-17",
+        "median_fee_in_episode": 9.621889835094047
+      },
+      {
+        "start": "2024-04-10",
+        "end": "2024-05-05",
+        "calendar_days": 26,
+        "days_above_threshold": 18,
+        "threshold": 8.97839014556602,
+        "peak_fee": 127.2135299400248,
+        "peak_date": "2024-04-20",
+        "median_fee_in_episode": 13.470167230476726
+      },
+      {
+        "start": "2024-06-07",
+        "end": "2024-06-08",
+        "calendar_days": 2,
+        "days_above_threshold": 2,
+        "threshold": 8.97839014556602,
+        "peak_fee": 83.81315518702735,
+        "peak_date": "2024-06-07",
+        "median_fee_in_episode": 52.47933889325772
+      }
+    ],
+    "elasticity": {
+      "levels_vs_transactions": {
+        "n": 1816,
+        "intercept": 8.358512952084682,
+        "slope": -0.622455164117352,
+        "slope_se_hac": 0.1565452767347352,
+        "slope_se_classical": 0.06381144305356792,
+        "intercept_se_hac": 1.9821482979376652,
+        "hac_lags": 7,
+        "t_stat_hac": -3.9761989444887416,
+        "p_value_hac": 7.27739972959307e-05,
+        "r_squared": 0.04984004838945977,
+        "residual_sd": 0.9822673904828219,
+        "durbin_watson": 0.08765857932040516,
+        "residual_lag1_autocorr": 0.9561473550919574,
+        "block_length": 14,
+        "reps": 1000,
+        "bootstrap_se": 0.20284760398130558,
+        "ci95_low": -0.997942311766214,
+        "ci95_high": -0.21842835973074676,
+        "fee_column": "fee_per_tx_usd",
+        "proxy_column": "transactions",
+        "specification": "levels",
+        "sample_start": "2021-12-16",
+        "sample_end": "2026-12-08",
+        "spearman_rho": -0.28666361122648404,
+        "interpretation": "Descriptive log-log association. Fees and congestion are jointly determined in the fee auction and both respond to demand shocks and the BTC price; this is not a causal elasticity."
+      },
+      "differences_vs_transactions": {
+        "n": 1815,
+        "intercept": -0.0007586788288654265,
+        "slope": -0.7543648534267263,
+        "slope_se_hac": 0.07516083972826727,
+        "slope_se_classical": 0.04002735209009387,
+        "intercept_se_hac": 0.004131700618643997,
+        "hac_lags": 7,
+        "t_stat_hac": -10.03667409989057,
+        "p_value_hac": 4.1650590101607027e-23,
+        "r_squared": 0.16381502259489233,
+        "residual_sd": 0.29003348237527027,
+        "durbin_watson": 2.3098933247943942,
+        "residual_lag1_autocorr": -0.15527146020406615,
+        "block_length": 14,
+        "reps": 1000,
+        "bootstrap_se": 0.08197107802619305,
+        "ci95_low": -0.899812861877833,
+        "ci95_high": -0.5916238676248036,
+        "fee_column": "fee_per_tx_usd",
+        "proxy_column": "transactions",
+        "specification": "differences",
+        "sample_start": "2021-12-16",
+        "sample_end": "2026-12-08",
+        "spearman_rho": -0.36351163342487885,
+        "interpretation": "Descriptive log-log association. Fees and congestion are jointly determined in the fee auction and both respond to demand shocks and the BTC price; this is not a causal elasticity."
+      },
+      "levels_vs_mempool": {
+        "n": 1502,
+        "intercept": -0.25689169336635154,
+        "slope": 0.24215218135918617,
+        "slope_se_hac": 0.02365383828737963,
+        "slope_se_classical": 0.009702032637546768,
+        "intercept_se_hac": 0.059205989999367985,
+        "hac_lags": 7,
+        "t_stat_hac": 10.237331397009891,
+        "p_value_hac": 8.025272678123706e-24,
+        "r_squared": 0.2934351224376076,
+        "residual_sd": 0.8437147029425969,
+        "durbin_watson": 0.19570457612836575,
+        "residual_lag1_autocorr": 0.9020314298066747,
+        "block_length": 14,
+        "reps": 1000,
+        "bootstrap_se": 0.03180480828950625,
+        "ci95_low": 0.1769544936298568,
+        "ci95_high": 0.3031497588340622,
+        "fee_column": "fee_per_tx_usd",
+        "proxy_column": "mempool_mb",
+        "specification": "levels",
+        "sample_start": "2021-12-16",
+        "sample_end": "2026-12-08",
+        "spearman_rho": 0.5883031404658001,
+        "interpretation": "Descriptive log-log association. Fees and congestion are jointly determined in the fee auction and both respond to demand shocks and the BTC price; this is not a causal elasticity."
+      },
+      "differences_vs_mempool": {
+        "n": 1501,
+        "intercept": -0.0012825499590669324,
+        "slope": 0.05400093476418805,
+        "slope_se_hac": 0.007578818842893948,
+        "slope_se_classical": 0.007263909397692995,
+        "intercept_se_hac": 0.004859809102361333,
+        "hac_lags": 7,
+        "t_stat_hac": 7.125244168465697,
+        "p_value_hac": 1.608235419407115e-12,
+        "r_squared": 0.03555791112498663,
+        "residual_sd": 0.31032465013215,
+        "durbin_watson": 2.3952391979212058,
+        "residual_lag1_autocorr": -0.19821800846944146,
+        "block_length": 14,
+        "reps": 1000,
+        "bootstrap_se": 0.008075992792389353,
+        "ci95_low": 0.03835069951782106,
+        "ci95_high": 0.06941379810806862,
+        "fee_column": "fee_per_tx_usd",
+        "proxy_column": "mempool_mb",
+        "specification": "differences",
+        "sample_start": "2021-12-16",
+        "sample_end": "2026-12-08",
+        "spearman_rho": 0.23567651570058487,
+        "interpretation": "Descriptive log-log association. Fees and congestion are jointly determined in the fee auction and both respond to demand shocks and the BTC price; this is not a causal elasticity."
+      },
+      "levels_btc_vs_mempool": {
+        "n": 1502,
+        "intercept": -11.142836826322545,
+        "slope": 0.2632080385027204,
+        "slope_se_hac": 0.031178907292642433,
+        "slope_se_classical": 0.012893373887549586,
+        "intercept_se_hac": 0.10319326860106245,
+        "hac_lags": 7,
+        "t_stat_hac": 8.441862186903258,
+        "p_value_hac": 7.260744033433296e-17,
+        "r_squared": 0.21742122949768405,
+        "residual_sd": 1.121242272197963,
+        "durbin_watson": 0.11799372483661112,
+        "residual_lag1_autocorr": 0.9409653203611291,
+        "block_length": 14,
+        "reps": 1000,
+        "bootstrap_se": 0.042659639419875314,
+        "ci95_low": 0.17450580619203612,
+        "ci95_high": 0.34010459262721876,
+        "fee_column": "fee_per_tx_btc",
+        "proxy_column": "mempool_mb",
+        "specification": "levels",
+        "sample_start": "2021-12-16",
+        "sample_end": "2026-12-08",
+        "spearman_rho": 0.5131738348982385,
+        "interpretation": "Descriptive log-log association. Fees and congestion are jointly determined in the fee auction and both respond to demand shocks and the BTC price; this is not a causal elasticity."
+      },
+      "levels_rate_vs_mempool": {
+        "n": 898,
+        "intercept": 0.3876460133876349,
+        "slope": 0.388848517873415,
+        "slope_se_hac": 0.03002874301193212,
+        "slope_se_classical": 0.013422054181120949,
+        "intercept_se_hac": 0.043955745165251484,
+        "hac_lags": 6,
+        "t_stat_hac": 12.9492106186031,
+        "p_value_hac": 2.796197284159064e-35,
+        "r_squared": 0.4836660435229202,
+        "residual_sd": 0.9119123754115565,
+        "durbin_watson": 0.24894134883507005,
+        "residual_lag1_autocorr": 0.8743777405903952,
+        "block_length": 14,
+        "reps": 1000,
+        "bootstrap_se": 0.04177836729481839,
+        "ci95_low": 0.2999457801805158,
+        "ci95_high": 0.4653894880751413,
+        "fee_column": "fee_rate_p50",
+        "proxy_column": "mempool_mb",
+        "specification": "levels",
+        "sample_start": "2023-12-16",
+        "sample_end": "2026-12-08",
+        "spearman_rho": 0.7808184283056528,
+        "interpretation": "Descriptive log-log association. Fees and congestion are jointly determined in the fee auction and both respond to demand shocks and the BTC price; this is not a causal elasticity."
+      }
+    },
+    "mempool_space_crosscheck": {
+      "source": "https://mempool.space/api/v1/mining/blocks/fee-rates/3y",
+      "overlap_days": 1086,
+      "median_fee_rate_sat_vb": 2.5,
+      "p90_fee_rate_sat_vb": 27.25,
+      "spearman_fee_per_tx_vs_median_rate": 0.9243312230486612
+    }
+  },
+  "ic3_crypto_fraud": {
+    "years": [
+      2022,
+      2025
+    ],
+    "crypto_complaints": {
+      "2022": 52091,
+      "2023": 69468,
+      "2024": 149686,
+      "2025": 181565
+    },
+    "crypto_losses_usd": {
+      "2022": 3845287413,
+      "2023": 5587490585,
+      "2024": 9322335911,
+      "2025": 11366669732
+    },
+    "crypto_losses_cagr": 0.4351638230646484,
+    "crypto_complaints_cagr": 0.5161999561711348,
+    "crypto_losses_multiple": 2.956000036192873,
+    "crypto_share_of_complaints": {
+      "2022": 0.06503700633252761,
+      "2023": 0.07890342996167729,
+      "2024": 0.17414825742380738,
+      "2025": 0.18001739049392373
+    },
+    "crypto_share_of_losses_approx": {
+      "2022": 0.37698896205882354,
+      "2023": 0.4469992468,
+      "2024": 0.5615865006626506,
+      "2025": 0.5444589611534224
+    },
+    "avg_loss_per_crypto_complaint_usd": {
+      "2022": 73818.65222399263,
+      "2023": 80432.58169228997,
+      "2024": 62279.277360608205,
+      "2025": 62603.8594002148
+    },
+    "investment_share_of_crypto_losses": {
+      "2022": 0.6683505610819734,
+      "2023": 0.7089110431136413,
+      "2024": 0.6242567447213714,
+      "2025": 0.6402815504097027
+    },
+    "yoy_growth": {
+      "2022": {
+        "complaints": null,
+        "losses": null
+      },
+      "2023": {
+        "complaints": 0.3335892956556794,
+        "losses": 0.4530748900875463
+      },
+      "2024": {
+        "complaints": 1.1547475096447286,
+        "losses": 0.6684298200029988
+      },
+      "2025": {
+        "complaints": 0.21297248907713473,
+        "losses": 0.2192941598025624
+      }
+    },
+    "caveats": [
+      "Victim-reported complaints and self-reported losses; understates true incidence.",
+      "2022-2023 sum the 'Cryptocurrency' and 'Cryptocurrency Wallet' descriptors; 2024-2025 use a single descriptor. The 2023->2024 complaint jump partly reflects reporting/classification change, not only incidence.",
+      "Crypto share of total losses uses rounded published totals and is approximate."
+    ]
+  },
+  "ic3_sources": {
+    "ic3_2022_annual": {
+      "title": "FBI IC3 2022 Internet Crime Report",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2022_IC3Report.pdf"
+    },
+    "ic3_2023_annual": {
+      "title": "FBI IC3 2023 Internet Crime Report",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2023_IC3Report.pdf"
+    },
+    "ic3_2023_crypto": {
+      "title": "FBI IC3 2023 Cryptocurrency Fraud Report",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2023_IC3CryptocurrencyReport.pdf"
+    },
+    "ic3_2024_annual": {
+      "title": "FBI IC3 2024 Annual Report",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+    },
+    "ic3_2025_annual": {
+      "title": "FBI IC3 2025 Annual Report",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf"
+    }
+  },
+  "pakistan_digital_adoption": {
+    "data_provenance": "real public data (World Bank API v2)",
+    "indicators": {
+      "FX.OWN.TOTL.ZS": {
+        "indicator_name": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)",
+        "pakistan_first": {
+          "year": 2011,
+          "value": 10.3062965935922
+        },
+        "pakistan_latest": {
+          "year": 2024,
+          "value": 27.2960071761925
+        },
+        "pakistan_observations": 5,
+        "missing_years_in_span": [
+          2012,
+          2013,
+          2015,
+          2016,
+          2018,
+          2019,
+          2020,
+          2022,
+          2023
+        ],
+        "change_last_decade": {
+          "from_year": 2014,
+          "from_value": 13.0361910901935,
+          "to_year": 2024,
+          "to_value": 27.2960071761925,
+          "change": 14.259816085999
+        },
+        "comparators_latest": {
+          "IND": {
+            "year": 2024,
+            "value": 89.0248224502547
+          },
+          "BGD": {
+            "year": 2024,
+            "value": 43.2839733431322
+          }
+        }
+      },
+      "IT.CEL.SETS.P2": {
+        "indicator_name": "Mobile cellular subscriptions (per 100 people)",
+        "pakistan_first": {
+          "year": 2000,
+          "value": 0.197891740440918
+        },
+        "pakistan_latest": {
+          "year": 2024,
+          "value": 76.8544559649986
+        },
+        "pakistan_observations": 25,
+        "missing_years_in_span": [],
+        "change_last_decade": {
+          "from_year": 2014,
+          "from_value": 63.3618438229803,
+          "to_year": 2024,
+          "to_value": 76.8544559649986,
+          "change": 13.49261214201831
+        },
+        "comparators_latest": {
+          "IND": {
+            "year": 2024,
+            "value": 79.3526921826412
+          },
+          "BGD": {
+            "year": 2024,
+            "value": 108.077037369691
+          }
+        }
+      },
+      "IT.NET.SECR.P6": {
+        "indicator_name": "Secure Internet servers (per 1 million people)",
+        "pakistan_first": {
+          "year": 2010,
+          "value": 0.532024227158645
+        },
+        "pakistan_latest": {
+          "year": 2024,
+          "value": 109.651337877655
+        },
+        "pakistan_observations": 15,
+        "missing_years_in_span": [],
+        "change_last_decade": {
+          "from_year": 2014,
+          "from_value": 2.23555311950272,
+          "to_year": 2024,
+          "to_value": 109.651337877655,
+          "change": 107.41578475815227
+        },
+        "comparators_latest": {
+          "IND": {
+            "year": 2024,
+            "value": 1212.44166069372
+          },
+          "BGD": {
+            "year": 2024,
+            "value": 527.061270034326
+          }
+        }
+      },
+      "IT.NET.USER.ZS": {
+        "indicator_name": "Individuals using the Internet (% of population)",
+        "pakistan_first": {
+          "year": 2001,
+          "value": 1.31855077925626
+        },
+        "pakistan_latest": {
+          "year": 2024,
+          "value": 57.253
+        },
+        "pakistan_observations": 21,
+        "missing_years_in_span": [
+          2021,
+          2022,
+          2023
+        ],
+        "change_last_decade": {
+          "from_year": 2014,
+          "from_value": 10.0,
+          "to_year": 2024,
+          "to_value": 57.253,
+          "change": 47.253
+        },
+        "comparators_latest": {
+          "IND": {
+            "year": 2025,
+            "value": 70.0
+          },
+          "BGD": {
+            "year": 2024,
+            "value": 53.42171316
+          }
+        }
+      }
+    },
+    "findex_pakistan": {
+      "country": "PAK",
+      "waves": {
+        "2011": 10.3062965935922,
+        "2014": 13.0361910901935,
+        "2017": 21.2932449054097,
+        "2021": 20.9806311316514,
+        "2024": 27.2960071761925
+      },
+      "change_pp_first_to_last": 16.9897105826003,
+      "note": "Global Findex survey years only; percentage points."
+    },
+    "caveats": [
+      "Pakistan internet use has no 2021-2023 observations in this vintage and jumps 2020->2024; treated as a likely series break, not interpolated.",
+      "Account ownership is Global Findex survey years only.",
+      "Descriptive exposure context only; no causal link to fraud incidence is estimated."
+    ]
+  }
+}
