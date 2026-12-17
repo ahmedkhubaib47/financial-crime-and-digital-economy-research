@@ -5,7 +5,7 @@ Two clearly separated parts:
 - a survey-analysis toolkit demonstrated on labeled synthetic data while
   the original undergraduate survey materials are being recovered;
 - public-data modules (Bitcoin fee market, FBI IC3 cryptocurrency-fraud
-  aggregates, World Bank digital-adoption indicators) analysed from
+  aggregates, World Bank digital-adoption indicators) analyzed from
   cited public sources.
 """
 

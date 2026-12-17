@@ -14,12 +14,12 @@ also not the recovered original research.
 | Original survey dataset | Not yet recovered; toolkit demonstrated on labeled synthetic data only |
 | Sample size (~200 discussed) | Unverified against original materials; not stated as fact |
 | Analysis code | Rebuilt toolkit (cleaning, reliability, association, anonymization) |
-| Blockchain cost data | Real public aggregates analysed (`fee_market.py`); synthetic series retained as labeled method check |
+| Blockchain cost data | Real public aggregates analyzed (`fee_market.py`); synthetic series retained as labeled method check |
 | Crypto-fraud aggregates | FBI IC3 published figures transcribed with citations (`ic3.py`) |
 | Digital-adoption context | World Bank indicators for Pakistan + comparators (`digital_adoption.py`) |
 | Drafts / write-ups | Not yet recovered |
 
-Whether the research areas were separate projects or one programme is
+Whether the research areas were separate projects or one program is
 being verified against original materials before they are combined or
 split.
 

@@ -111,7 +111,7 @@ def yearly_fee_stats(panel: pd.DataFrame,
     """Per-calendar-year fee level and volatility statistics.
 
     Volatility is the standard deviation of daily log changes within the
-    year (also reported annualised by sqrt(365) for scale only).
+    year (also reported annualized by sqrt(365) for scale only).
     """
     frame = panel[["date", column]].dropna().copy()
     frame["year"] = frame["date"].dt.year

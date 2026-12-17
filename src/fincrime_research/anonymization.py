@@ -2,7 +2,7 @@
 
 Rules enforced here before any respondent-level file leaves the analysis
 environment: direct identifiers are dropped, quasi-identifiers are
-generalised, and small cells are suppressed in published cross-tabulations.
+generalized, and small cells are suppressed in published cross-tabulations.
 Participant-level personal information is never published from this
 repository.
 """
@@ -33,7 +33,7 @@ def anonymize_for_publication(
     frame: pd.DataFrame, questionnaire: Questionnaire,
     generalise_age: bool = True,
 ) -> pd.DataFrame:
-    """Drop direct identifiers and generalise quasi-identifiers."""
+    """Drop direct identifiers and generalize quasi-identifiers."""
     out = frame.drop(columns=questionnaire.identifier_columns, errors="ignore").copy()
     if generalise_age and "age_band" in out.columns:
         out["age_band"] = out["age_band"].map(

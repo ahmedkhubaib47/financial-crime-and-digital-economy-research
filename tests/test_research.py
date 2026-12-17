@@ -106,7 +106,7 @@ class TestAssociation(unittest.TestCase):
 
 
 class TestAnonymization(unittest.TestCase):
-    def test_identifiers_dropped_and_age_generalised(self):
+    def test_identifiers_dropped_and_age_generalized(self):
         instrument = questionnaire.demonstration_questionnaire()
         raw = survey_generator.generate_synthetic_survey(200, seed=9)
         published = anonymization.anonymize_for_publication(raw, instrument)

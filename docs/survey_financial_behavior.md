@@ -10,7 +10,7 @@ Rebuilt toolkit (`src/fincrime_research/`):
 - `reliability.py` — Cronbach's alpha and corrected item-total correlations
 - `association.py` — chi-square with Cramer's V; logistic regression with
   odds ratios and Wald confidence intervals
-- `anonymization.py` — identifier removal, generalisation, small-cell
+- `anonymization.py` — identifier removal, generalization, small-cell
   suppression, k-anonymity check
 
 Data status: original responses are not yet recovered. The toolkit is

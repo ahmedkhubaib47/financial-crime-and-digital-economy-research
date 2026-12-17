@@ -38,8 +38,8 @@ import numpy as np
 import pandas as pd
 
 USER_AGENT = (
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    "financial-crime-and-digital-economy-research/1.0 "
+    "(public-data analysis; github.com/ahmedkhubaib47)"
 )
 
 ACCESS_DATE = "2026-12-15"

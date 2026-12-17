@@ -2,7 +2,7 @@
 
 Undergraduate research recovery (Lahore University of Management
 Sciences) on financial crime and the digital economy, extended with a
-public-data analysis programme. The repository has two clearly
+public-data analysis program. The repository has two clearly
 separated parts:
 
 1. **Public-data analysis (real data, cited)** — Bitcoin transaction
@@ -37,7 +37,7 @@ src/fincrime_research/
   cleaning.py          validation, reverse coding, scale scoring
   reliability.py       Cronbach's alpha, item diagnostics
   association.py       chi-square/Cramer's V, logistic regression + ORs
-  anonymization.py     identifier removal, generalisation, k-anonymity
+  anonymization.py     identifier removal, generalization, k-anonymity
   survey_generator.py  documented synthetic survey generator
   blockchain_costs.py  synthetic fee series (labeled method check)
 scripts/
@@ -210,10 +210,10 @@ Full output: `results/demonstration_summary.md` / `.json`.
 
 ## Methodology Notes
 
-- **Downloads and caching.** `public_data.py` fetches with a
-  browser-like user agent, retries transient HTTP 502/503s from
-  Blockchain.info with backoff, validates payload structure (an HTML
-  bot-check page raises instead of parsing as data), and caches raw
+- **Downloads and caching.** `public_data.py` fetches public API
+  endpoints with an identifying user agent, retries transient HTTP
+  502/503 responses with backoff, validates payload structure (an HTML
+  error page raises instead of parsing as data), and caches raw
   JSON under `data/raw/` with a provenance manifest.
 - **Inference.** Daily fee series are autocorrelated and
   heteroskedastic (residual lag-1 autocorrelation ≈ 0.9 in levels), so
@@ -247,7 +247,11 @@ Full output: `results/demonstration_summary.md` / `.json`.
 
 ## Status
 
-Public-data programme complete and tested (27 tests passing).
+Public-data program complete and tested (27 tests passing).
 Undergraduate materials recovery in progress: original questionnaire,
 dataset and drafts not yet recovered; whether the research areas were
 separate projects is being verified before they are combined or split.
+
+## Author
+
+**Ahmed Khubaib** — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS. LinkedIn: [linkedin.com/in/ahmed-khubaib47](https://www.linkedin.com/in/ahmed-khubaib47)
