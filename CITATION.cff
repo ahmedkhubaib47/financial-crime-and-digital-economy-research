@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Financial Crime and Digital Economy Research"
+abstract: "Cited public-data analysis of Bitcoin transaction fees, FBI IC3 cryptocurrency-fraud aggregates, and World Bank digital-adoption indicators for Pakistan, plus a clearly labeled synthetic survey toolkit; undergraduate materials recovery in progress."
+type: software
+version: 0.1.0
+date-released: 2026-12-17
+repository-code: "https://github.com/ahmedkhubaib47/financial-crime-and-digital-economy-research"
+url: "https://github.com/ahmedkhubaib47/financial-crime-and-digital-economy-research"
+authors:
+  - family-names: "Khubaib"
+    given-names: "Ahmed"
+    affiliation: "Georgia State University"
+keywords:
+  - financial crime
+  - digital economy
+  - cryptocurrency fraud
+  - Bitcoin fees
+  - World Bank
+  - Pakistan

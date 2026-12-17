@@ -1,5 +1,69 @@
 # Financial Crime and Digital Economy Research
 
+Ahmed Khubaib — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS
+
+## Abstract
+
+This repository combines a cited public-data analysis program with a
+clearly labeled synthetic survey toolkit, extending undergraduate
+research at LUMS whose original materials are still being recovered
+(research in progress; nothing here is peer-reviewed). On real public
+data: the median daily mean Bitcoin transaction fee was USD 1.34
+over 1,816 days (2021-12-16 to 2026-12-08) with a heavy right tail
+(99th percentile USD 22.52); FBI IC3 reported cryptocurrency-fraud
+losses rose from USD 3.85 billion (2022) to USD 11.37 billion (2025),
+with a 2024 descriptor change that limits comparability; and World
+Bank indicators show Pakistan's account ownership at 27.3% of adults
+in 2024, far below India (89.0%) and Bangladesh (43.3%), while
+internet use reached 57.3% in 2024 after a likely methodology break.
+Survey-toolkit numbers are synthetic method checks only, never the
+original survey's findings.
+
+## Research question and contribution
+
+**Questions.** How do Bitcoin transaction fees behave under network
+congestion? How large and concentrated is reported
+cryptocurrency fraud in IC3 data? And how does Pakistan's digital
+adoption compare with regional peers as exposure context for
+digital-fraud risk?
+
+**Contribution.** A validated public-data pipeline with per-figure
+provenance (source, URL, access date), descriptive fee-congestion
+inference using Newey–West HAC errors and block bootstrap with
+explicit non-causal reading, IC3 aggregates transcribed from primary
+report PDFs with descriptor-change reconciliation, World Bank
+comparisons that show gaps instead of interpolating them, and a
+tested survey toolkit (cleaning, reliability, association,
+anonymization) demonstrated only on labeled synthetic data while
+recovery continues.
+
+## Data
+
+- **Bitcoin fees (real):** Blockchain.info Charts API aggregates and
+  mempool.space fee-rate percentiles, accessed 2026-12-15; raw
+  payloads are cached in git-ignored `data/raw/` with a provenance
+  manifest and are not redistributed here. Endpoints are listed in
+  [`docs/public_data_sources.md`](docs/public_data_sources.md).
+- **Cryptocurrency fraud (reported):** FBI IC3 annual and
+  cryptocurrency-fraud report PDFs, 2022–2025, transcribed into the
+  committed cited table `data/sample/ic3_crypto_aggregates.csv`
+  with per-row source, URL, access date, and precision. Figures are
+  victim-reported and understate true incidence.
+- **Digital adoption (real):** World Bank API v2 indicators
+  IT.NET.USER.ZS, FX.OWN.TOTL.ZS, IT.CEL.SETS.P2, and
+  IT.NET.SECR.P6 for Pakistan, India, and Bangladesh, accessed
+  2026-12-15 (API vintage last updated 2026-11-11); tidy tables are
+  committed under `data/sample/`.
+- **Survey toolkit (synthetic):** documented in-repository generator
+  (400 synthetic respondents, seed 7); no participant-level personal
+  information is published, and the original survey remains
+  unrecovered (see `docs/recovery_log.md`).
+- **Access and reuse:** all external sources are public and cited at
+  the URLs in `docs/public_data_sources.md`; cite the original
+  Blockchain.info, mempool.space, FBI IC3, and World Bank sources
+  for reused figures. No reuse license for those sources is claimed
+  by this repository.
+
 Undergraduate research recovery (Lahore University of Management
 Sciences) on financial crime and the digital economy, extended with a
 public-data analysis program. The repository has two clearly
@@ -52,7 +116,15 @@ tests/                 27 unit tests (no network required)
 results/               summaries (JSON + Markdown) and figures
 ```
 
-## How to Run
+## Reproducibility
+
+Environment: Python with [`requirements.txt`](requirements.txt)
+(NumPy, pandas, SciPy, scikit-learn, Matplotlib). Public-data results
+are tied to the 2026-12-15 access vintage; the analysis runs offline
+from the raw cache, and any synthetic fallback is labeled
+**SIMULATED** in its output. Fixed seeds: synthetic survey 7,
+synthetic fee series 11, block bootstrap 20261215.
+
 
 ```bash
 pip install -r requirements.txt
@@ -208,7 +280,7 @@ and US-reported IC3 data are not merged with Pakistan aggregates.
 
 Full output: `results/demonstration_summary.md` / `.json`.
 
-## Methodology Notes
+## Methods
 
 - **Downloads and caching.** `public_data.py` fetches public API
   endpoints with an identifying user agent, retries transient HTTP
@@ -251,6 +323,38 @@ Public-data program complete and tested (27 tests passing).
 Undergraduate materials recovery in progress: original questionnaire,
 dataset and drafts not yet recovered; whether the research areas were
 separate projects is being verified before they are combined or split.
+
+## References
+
+- Federal Bureau of Investigation, Internet Crime Complaint Center.
+  *Internet Crime Reports*, 2022–2025, and *Cryptocurrency Fraud
+  Report* (2023). https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+  (full register in [`docs/public_data_sources.md`](docs/public_data_sources.md)).
+- World Bank. *World Development Indicators* and *Global Findex*
+  indicators IT.NET.USER.ZS, FX.OWN.TOTL.ZS, IT.CEL.SETS.P2,
+  IT.NET.SECR.P6, via API v2. https://api.worldbank.org/v2/country/PAK;IND;BGD/indicator/IT.NET.USER.ZS?format=json&per_page=500&date=2000:2026
+- Blockchain.info. *Charts API* (transaction fees, transactions,
+  market price, mempool size). https://api.blockchain.info/charts/transaction-fees?timespan=5years&format=json
+- mempool.space. *Mining fee-rates API* (fee-rate percentiles).
+  https://mempool.space/api/v1/mining/blocks/fee-rates/3y
+
+## Citation
+
+If you use this work, please cite it using the metadata in
+[`CITATION.cff`](CITATION.cff):
+
+> Khubaib, A. (2026). *Financial Crime and Digital Economy Research* (Version 0.1.0) [Software].
+> https://github.com/ahmedkhubaib47/financial-crime-and-digital-economy-research
+
+```bibtex
+@software{khubaib_2026_financial_crime_and_digital_economy_research,
+  author  = {Khubaib, Ahmed},
+  title   = {Financial Crime and Digital Economy Research},
+  version = {0.1.0},
+  year    = {2026},
+  url     = {https://github.com/ahmedkhubaib47/financial-crime-and-digital-economy-research}
+}
+```
 
 ## Author
 
